@@ -1,0 +1,24 @@
+.section {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.book-link {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-5);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card p {
+  color: var(--text-color);
+}
